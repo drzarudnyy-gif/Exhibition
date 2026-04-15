@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Алексей Пьяни́ца — художник, Балашиха | Alexey Pyanitsa — artist</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Алексей Трофимович Пьяни́ца — художник из Балашихи. Виртуальная выставка картин. Alexey Trofimovich Pyanitsa — artist from Balashikha. Virtual art exhibition.">
+    <meta name="keywords" content="Алексей Пьяница, Пьяница художник, художник Балашиха, Алексей Трофимович Пьяница, картины Пьяница, Alexey Pyanitsa, Pyanitsa artist, Balashikha artist, Russian painter, virtual exhibition, виртуальная выставка, живопись, русский художник">
+    <meta name="author" content="Алексей Трофимович Пьяни́ца / Alexey Trofimovich Pyanitsa">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph (Facebook, VK, Telegram) -->
+    <meta property="og:title" content="Алексей Пьяни́ца — художник | Alexey Pyanitsa — artist">
+    <meta property="og:description" content="Виртуальная выставка работ художника Алексея Трофимовича Пьяницы из Балашихи. Virtual exhibition of artist Alexey Pyanitsa.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Алексей Пьяни́ца — художник | Alexey Pyanitsa — artist">
+    <meta name="twitter:description" content="Виртуальная выставка работ художника Алексея Пьяницы из Балашихи.">
+
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Алексей Трофимович Пьяница — Виртуальная выставка",
+        "alternateName": "Alexey Trofimovich Pyanitsa — Virtual Exhibition",
+        "description": "Виртуальная выставка картин художника Алексея Трофимовича Пьяницы из Балашихи",
+        "inLanguage": ["ru", "en"]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Алексей Трофимович Пьяница",
+        "alternateName": "Alexey Trofimovich Pyanitsa",
+        "jobTitle": "Художник",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Балашиха",
+            "addressCountry": "RU"
+        }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ExhibitionEvent",
+        "name": "Виртуальная выставка Алексея Пьяницы",
+        "description": "Онлайн-выставка работ художника Алексея Трофимовича Пьяницы",
+        "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+        "location": {
+            "@type": "VirtualLocation"
+        },
+        "organizer": {
+            "@type": "Person",
+            "name": "Семья Зарудных"
+        }
+    }
+    </script>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'gallery-black': '#0a0a0a',
+                        'gallery-dark': '#111111',
+                        'gallery-gray': '#1a1a1a',
+                        'gallery-light': '#2a2a2a',
+                        'gallery-cream': '#f0ebe3',
+                        'gallery-gold': '#c9a96e',
+                        'gallery-gold-light': '#d4ba85',
+                    },
+                    fontFamily: {
+                        'display': ['"Playfair Display"', 'Georgia', 'serif'],
+                        'body': ['"Inter"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* ===== CUSTOM STYLES ===== */
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c9a96e;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d4ba85;
+        }
+
+        /* Selection color */
+        ::selection {
+            background: rgba(201, 169, 110, 0.3);
+            color: #f0ebe3;
+        }
+
+        /* Navbar glassmorphism */
+        .navbar-glass {
+            background: rgba(10, 10, 10, 0.0);
+            backdrop-filter: blur(0px);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .navbar-glass.scrolled {
+            background: rgba(10, 10, 10, 0.92);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(201, 169, 110, 0.15);
+        }
+
+        /* Hero overlay gradient */
+        .hero-overlay {
+            background: linear-gradient(
+                180deg,
+                rgba(10, 10, 10, 0.3) 0%,
+                rgba(10, 10, 10, 0.1) 30%,
+                rgba(10, 10, 10, 0.2) 60%,
+                rgba(10, 10, 10, 0.85) 100%
+            );
+        }
+
+        /* Text glow effect */
+        .text-glow {
+            text-shadow: 0 0 40px rgba(201, 169, 110, 0.15);
+        }
+
+        /* Gold line animation */
+        .gold-line {
+            width: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #c9a96e, transparent);
+            transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .gold-line.visible {
+            width: 120px;
+        }
+
+        /* Gallery grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 16px;
+        }
+        @media (min-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+                gap: 20px;
+            }
+        }
+        @media (min-width: 1280px) {
+            .gallery-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 24px;
+            }
+        }
+
+        /* Gallery card */
+        .gallery-card {
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            aspect-ratio: auto;
+            background: #111111;
+            border-radius: 2px;
+        }
+        .gallery-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+                        filter 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .gallery-card:hover img {
+            transform: scale(1.05);
+            filter: brightness(0.7);
+        }
+        .gallery-card .card-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 24px 16px 16px;
+            background: linear-gradient(transparent, rgba(10, 10, 10, 0.9));
+            transform: translateY(100%);
+            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .gallery-card:hover .card-overlay {
+            transform: translateY(0);
+        }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            background: rgba(0, 0, 0, 0.97);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.4s ease, visibility 0.4s ease;
+        }
+        .lightbox.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        .lightbox-image {
+            max-width: 90vw;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 2px;
+            box-shadow: 0 25px 80px rgba(0, 0, 0, 0.6);
+            transform: scale(0.9);
+            opacity: 0;
+            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+                        opacity 0.4s ease;
+        }
+        .lightbox.active .lightbox-image {
+            transform: scale(1);
+            opacity: 1;
+        }
+
+        /* Lightbox nav buttons */
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 56px;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(201, 169, 110, 0.1);
+            border: 1px solid rgba(201, 169, 110, 0.25);
+            border-radius: 50%;
+            color: #c9a96e;
+            font-size: 24px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        .lightbox-nav:hover {
+            background: rgba(201, 169, 110, 0.2);
+            border-color: rgba(201, 169, 110, 0.5);
+        }
+        .lightbox-nav.prev { left: 24px; }
+        .lightbox-nav.next { right: 24px; }
+
+        /* Lightbox close button */
+        .lightbox-close {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(201, 169, 110, 0.1);
+            border: 1px solid rgba(201, 169, 110, 0.25);
+            border-radius: 50%;
+            color: #c9a96e;
+            font-size: 28px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        .lightbox-close:hover {
+            background: rgba(201, 169, 110, 0.25);
+            transform: rotate(90deg);
+        }
+
+        /* Lightbox info panel */
+        .lightbox-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 24px 32px;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+            text-align: center;
+        }
+
+        /* Lightbox counter */
+        .lightbox-counter {
+            position: absolute;
+            top: 32px;
+            left: 32px;
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            color: rgba(201, 169, 110, 0.6);
+            letter-spacing: 2px;
+        }
+
+        /* Fade-in animation */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Section divider */
+        .section-divider {
+            width: 60px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #c9a96e, transparent);
+        }
+
+        /* Quote styling */
+        .quote-block {
+            position: relative;
+            padding-left: 24px;
+            border-left: 2px solid rgba(201, 169, 110, 0.3);
+        }
+        .quote-block::before {
+            content: '\201C';
+            position: absolute;
+            top: -20px;
+            left: 8px;
+            font-family: 'Playfair Display', serif;
+            font-size: 60px;
+            color: rgba(201, 169, 110, 0.15);
+            line-height: 1;
+        }
+
+        /* Mobile menu */
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .mobile-menu.open {
+            transform: translateX(0);
+        }
+
+        /* Hamburger animation */
+        .hamburger span {
+            transition: all 0.3s ease;
+        }
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(6px, 6px);
+        }
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+
+        /* CTA button shine effect */
+        .btn-shine {
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-shine::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(
+                45deg,
+                transparent 40%,
+                rgba(255, 255, 255, 0.08) 50%,
+                transparent 60%
+            );
+            transform: translateX(-100%);
+            transition: transform 0.6s ease;
+        }
+        .btn-shine:hover::after {
+            transform: translateX(100%);
+        }
+
+        /* About section image placeholder */
+        .portrait-frame {
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            padding: 8px;
+            background: rgba(201, 169, 110, 0.03);
+        }
+
+        /* Subtle grain texture overlay */
+        .grain-overlay::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            opacity: 0.03;
+            pointer-events: none;
+            z-index: 99;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+        }
+
+        /* Loading skeleton */
+        .skeleton {
+            background: linear-gradient(90deg, #1a1a1a 25%, #222 50%, #1a1a1a 75%);
+            background-size: 200% 100%;
+            animation: skeleton-loading 1.5s infinite;
+        }
+        @keyframes skeleton-loading {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+
+        /* Biography text styling */
+        .bio-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.15rem;
+            line-height: 1.9;
+            color: rgba(240, 235, 227, 0.75);
+        }
+        @media (min-width: 768px) {
+            .bio-text {
+                font-size: 1.25rem;
+            }
+        }
+
+        /* Language switcher */
+        .lang-switch {
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: rgba(240, 235, 227, 0.5);
+            background: rgba(201, 169, 110, 0.08);
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            padding: 5px 12px;
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+        .lang-switch:hover {
+            color: #c9a96e;
+            border-color: rgba(201, 169, 110, 0.5);
+            background: rgba(201, 169, 110, 0.15);
+        }
+    </style>
+</head>
+
+<body class="bg-gallery-black text-gallery-cream grain-overlay">
+
+    <!-- ===== NAVBAR ===== -->
+    <nav id="navbar" class="navbar-glass fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo / Artist Name -->
+                <a href="#home" class="font-display text-lg md:text-xl tracking-wider text-gallery-cream hover:text-gallery-gold transition-colors duration-300" data-i18n="nav_logo">
+                    Алексей Пьяни́ца
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-10">
+                    <a href="#home" class="nav-link font-body text-sm tracking-widest uppercase text-gallery-cream/60 hover:text-gallery-gold transition-colors duration-300" data-i18n="nav_home">Главная</a>
+                    <a href="#about" class="nav-link font-body text-sm tracking-widest uppercase text-gallery-cream/60 hover:text-gallery-gold transition-colors duration-300" data-i18n="nav_about">О художнике</a>
+                    <a href="#exhibition" class="nav-link font-body text-sm tracking-widest uppercase text-gallery-cream/60 hover:text-gallery-gold transition-colors duration-300" data-i18n="nav_exhibition">Выставка</a>
+                    <a href="#contact" class="nav-link font-body text-sm tracking-widest uppercase text-gallery-cream/60 hover:text-gallery-gold transition-colors duration-300" data-i18n="nav_contact">Контакты</a>
+                    <button id="lang-btn" class="lang-switch" onclick="toggleLang()">EN</button>
+                </div>
+
+                <!-- Hamburger Menu Button (Mobile) -->
+                <button id="hamburger-btn" class="hamburger md:hidden flex flex-col justify-center items-center w-10 h-10 space-y-1.5 z-50" aria-label="Menu">
+                    <span class="block w-6 h-0.5 bg-gallery-cream"></span>
+                    <span class="block w-6 h-0.5 bg-gallery-cream"></span>
+                    <span class="block w-6 h-0.5 bg-gallery-cream"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 w-full h-full bg-gallery-black/98 backdrop-blur-xl md:hidden flex flex-col items-center justify-center space-y-8 z-40">
+            <a href="#home" class="mobile-nav-link font-display text-2xl text-gallery-cream/80 hover:text-gallery-gold transition-colors duration-300" data-i18n="nav_home">Главная</a>
+            <a href="#about" class="mobile-nav-link font-display text-2xl text-gallery-cream/80 hover:text-gallery-gold transition-colors duration-300" data-i18n="nav_about">О художнике</a>
+            <a href="#exhibition" class="mobile-nav-link font-display text-2xl text-gallery-cream/80 hover:text-gallery-gold transition-colors duration-300" data-i18n="nav_exhibition">Выставка</a>
+            <a href="#contact" class="mobile-nav-link font-display text-2xl text-gallery-cream/80 hover:text-gallery-gold transition-colors duration-300" data-i18n="nav_contact">Контакты</a>
+            <div class="section-divider mt-4"></div>
+            <button class="lang-switch mt-4" onclick="toggleLang()" data-i18n="lang_btn_mobile">EN</button>
+        </div>
+    </nav>
+
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="relative w-full h-screen overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0">
+            <img
+                src="./images/001.jpg"
+                alt="Алексей Трофимович Пьяни́ца — избранная работа"
+                class="w-full h-full object-cover"
+                loading="eager"
+            >
+        </div>
+
+        <!-- Overlay -->
+        <div class="hero-overlay absolute inset-0"></div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 flex flex-col items-center justify-center h-full text-center px-6">
+            <div class="fade-in">
+                <p class="font-body text-xs md:text-sm tracking-[0.4em] uppercase text-gallery-gold/80 mb-6" data-i18n="hero_subtitle">Виртуальная выставка</p>
+                <h1 class="font-display text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-medium text-gallery-cream text-glow leading-tight mb-4">
+                    <span data-i18n="hero_name_first">Алексей</span><br>
+                    <span class="italic font-normal" data-i18n="hero_name_last">Пьяни́ца</span>
+                </h1>
+                <div class="gold-line mx-auto my-8"></div>
+                <p class="font-body text-sm md:text-base text-gallery-cream/50 tracking-wider max-w-lg mx-auto mb-10" data-i18n="hero_dates">
+                    1944 &mdash; 2013 &nbsp;&bull;&nbsp; Художник, военный, путешественник
+                </p>
+                <a href="#exhibition" class="btn-shine inline-block border border-gallery-gold/40 text-gallery-gold font-body text-xs tracking-[0.3em] uppercase px-10 py-4 hover:bg-gallery-gold/10 transition-all duration-500" data-i18n="hero_cta">
+                    Войти на выставку
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center opacity-50">
+            <div class="w-px h-12 bg-gradient-to-b from-transparent to-gallery-gold/50"></div>
+        </div>
+    </section>
+
+
+    <!-- ===== ABOUT THE ARTIST ===== -->
+    <section id="about" class="relative py-24 md:py-32 bg-gallery-black">
+        <div class="max-w-6xl mx-auto px-6 lg:px-8">
+
+            <!-- Section Header -->
+            <div class="text-center mb-16 md:mb-24 fade-in">
+                <p class="font-body text-xs tracking-[0.4em] uppercase text-gallery-gold/70 mb-4" data-i18n="about_label">Биография</p>
+                <h2 class="font-display text-3xl md:text-5xl font-medium text-gallery-cream" data-i18n="about_title">О художнике</h2>
+                <div class="section-divider mx-auto mt-6"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+
+                <!-- Portrait -->
+                <div class="lg:col-span-4 fade-in">
+                    <div class="portrait-frame">
+                        <img
+                            src="./images/180.jpg"
+                            alt="Алексей Трофимович Пьяни́ца — портрет"
+                            class="w-full aspect-[3/4] object-cover"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="mt-6 text-center">
+                        <p class="font-display text-lg italic text-gallery-cream/60" data-i18n="portrait_name">Алексей Трофимович Пьяни́ца</p>
+                        <p class="font-body text-sm text-gallery-cream/40 mt-1" data-i18n="portrait_born">15 апреля 1944, Харьковская область</p>
+                    </div>
+                </div>
+
+                <!-- Biography Text -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="fade-in bio-text">
+                        <p data-i18n="bio_1">
+                            В мастерской на верхнем этаже многоквартирного дома в подмосковной Балашихе всё выглядит так, будто её владелец только что вышел и вот-вот вернётся к своим работам. Рядом с коробкой, полной тюбиков масляной краски &mdash; банки с разноцветной эмалью, чуть поодаль стройные ряды свёрл по металлу, у стенки стоит массивная муфельная печь для обжига эмалей. По стенам висят картины, настолько разные, что представить все их принадлежащими одному человеку, непросто.
+                        </p>
+                    </div>
+                    <div class="fade-in bio-text">
+                        <p data-i18n="bio_2">
+                            Всё это &mdash; богатое творческое наследие всего лишь одного человека, Алексея Трофимовича Пьяницы. Военного и артиста, путешественника и авиационного техника, мужа и отца. Художника, успевшего за не очень долгую творческую жизнь попробовать чуть ли не все доступные способы выражения той импрессии, того острого и яркого чувства окружающего мира, которое переполняло его.
+                        </p>
+                    </div>
+
+                    <div class="fade-in">
+                        <div class="quote-block my-8">
+                            <p class="font-display text-lg md:text-xl italic text-gallery-cream/70 leading-relaxed" data-i18n="quote_1">
+                                Искусство способно украшать жизнь, но не заменять её.
+                            </p>
+                            <p class="font-body text-sm text-gallery-gold/60 mt-3" data-i18n="quote_1_author">&mdash; Алексей Пьяни́ца</p>
+                        </div>
+                    </div>
+
+                    <div class="fade-in bio-text">
+                        <p data-i18n="bio_3">
+                            Алексей Пьяни́ца родился 15 апреля 1944 года на Украине, в селе Сеньково Купинского района Харьковской области. С самого детства ему отчаянно нравилось творчество, рисование и музыка. Когда Алексею исполнилось 14 лет, мать успела подарить ему баян &mdash; инструмент, который сопровождал его всю жизнь, как воспоминание о рано ушедшей маме.
+                        </p>
+                    </div>
+
+                    <div class="fade-in bio-text">
+                        <p data-i18n="bio_4">
+                            В июле 1962 года Алексей становится курсантом Иркутского военного авиационно-технического училища. Случайная встреча на выставке художника Владимира Каневского на Верхней Масловке переросла в крепкую дружбу с художником-иллюстратором Эдуардом Зарянским &mdash; встречу, возможно сильнее других повлиявшую на становление Пьяницы как художника.
+                        </p>
+                    </div>
+
+                    <div class="fade-in bio-text">
+                        <p data-i18n="bio_5">
+                            В 1976 году, убеждённый другом, Алексей Трофимович поступает в Строгановское училище на факультет дизайна. Важным этапом стало открытие аэрографии &mdash; струя краски из аэрографа словно становилась инверсионным следом самолёта. Серия работ, посвящённых фигурам высшего пилотажа, стала отправной точкой, в которой Пьяни́ца сформировал свой собственный, непохожий ни на кого, художественный почерк.
+                        </p>
+                    </div>
+
+                    <div class="fade-in bio-text">
+                        <p data-i18n="bio_6">
+                            В 1994 году, в возрасте 50 лет, после почти тридцати лет службы, Алексей Трофимович уходит на пенсию в звании полковника ВВС. Именно тогда начинается самый плодотворный этап: более 300 картин были созданы за 19 лет, в которые он смог полностью отдать себя искусству. Куба, Чили, Доминикана, Шотландия, Таймыр &mdash; из каждого путешествия он привозил новые впечатления, тут же выплёскивая их красками.
+                        </p>
+                    </div>
+
+                    <div class="fade-in">
+                        <div class="quote-block my-8">
+                            <p class="font-display text-lg md:text-xl italic text-gallery-cream/70 leading-relaxed" data-i18n="quote_2">
+                                Я на 100 процентов уверен: отец жил не ради картин. Он жил ради мгновений их создания.
+                            </p>
+                            <p class="font-body text-sm text-gallery-gold/60 mt-3" data-i18n="quote_2_author">&mdash; Виктор Зарудный, младший сын</p>
+                        </div>
+                    </div>
+
+                    <div class="fade-in bio-text">
+                        <p data-i18n="bio_7">
+                            Он не тяготился тем, что есть какие-то признанные, маститые художники, и есть он. Он трезво оценивал, как прошла его жизнь. Трагедии не было. И он был счастливым человеком. Счастливым.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== THE EXHIBITION ===== -->
+    <section id="exhibition" class="relative py-24 md:py-32 bg-gallery-dark">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+            <!-- Section Header -->
+            <div class="text-center mb-16 md:mb-24 fade-in">
+                <p class="font-body text-xs tracking-[0.4em] uppercase text-gallery-gold/70 mb-4" data-i18n="exhibition_label">Коллекция работ</p>
+                <h2 class="font-display text-3xl md:text-5xl font-medium text-gallery-cream" data-i18n="exhibition_title">Выставка</h2>
+                <div class="section-divider mx-auto mt-6"></div>
+                <p class="font-body text-sm text-gallery-cream/40 mt-6 max-w-xl mx-auto" data-i18n="exhibition_desc">
+                    Более 180 произведений &mdash; живопись, аэрография, пространственные композиции, этюды
+                </p>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div id="gallery-grid" class="gallery-grid">
+                <!-- Gallery items are injected by JavaScript -->
+            </div>
+
+            <!-- Load More Button -->
+            <div id="load-more-container" class="text-center mt-16 fade-in">
+                <button id="load-more-btn" class="btn-shine inline-block border border-gallery-gold/30 text-gallery-gold/80 font-body text-xs tracking-[0.3em] uppercase px-10 py-4 hover:bg-gallery-gold/10 transition-all duration-500" data-i18n="load_more">
+                    Показать ещё
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== CONTACT / FOOTER ===== -->
+    <footer id="contact" class="relative py-20 md:py-24 bg-gallery-black border-t border-gallery-cream/5">
+        <div class="max-w-5xl mx-auto px-6 lg:px-8">
+
+            <div class="text-center mb-16 fade-in">
+                <p class="font-body text-xs tracking-[0.4em] uppercase text-gallery-gold/70 mb-4" data-i18n="contact_label">Связаться</p>
+                <h2 class="font-display text-3xl md:text-4xl font-medium text-gallery-cream" data-i18n="contact_title">Контакты</h2>
+                <div class="section-divider mx-auto mt-6"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center mb-16 fade-in">
+                <div>
+                    <p class="font-body text-xs tracking-[0.3em] uppercase text-gallery-gold/60 mb-2" data-i18n="contact_email_label">Email</p>
+                    <a href="mailto:vzarudny@mail.ru" class="font-body text-sm text-gallery-cream/60 hover:text-gallery-gold transition-colors duration-300">vzarudny@mail.ru</a>
+                </div>
+                <div>
+                    <p class="font-body text-xs tracking-[0.3em] uppercase text-gallery-gold/60 mb-2" data-i18n="contact_location_label">Местоположение</p>
+                    <p class="font-body text-sm text-gallery-cream/60" data-i18n="contact_location">Балашиха, Площадь Победы, д.1</p>
+                </div>
+                <div>
+                    <p class="font-body text-xs tracking-[0.3em] uppercase text-gallery-gold/60 mb-2" data-i18n="contact_legacy_label">Наследие</p>
+                    <p class="font-body text-sm text-gallery-cream/60" data-i18n="contact_legacy">Семья Зарудных</p>
+                </div>
+            </div>
+
+            <!-- View Counter -->
+            <div class="text-center mb-10 fade-in">
+                <div class="inline-flex items-center gap-3 px-5 py-2.5 rounded-full border border-gallery-cream/10 bg-gallery-cream/5">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-gallery-gold/60" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.64 0 8.577 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.64 0-8.577-3.007-9.963-7.178z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                    <span class="font-body text-xs tracking-[0.2em] uppercase text-gallery-cream/40" data-i18n="views_label">Просмотры:</span>
+                    <span id="view-counter" class="font-body text-sm text-gallery-gold/70 font-medium tabular-nums">—</span>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="border-t border-gallery-cream/5 pt-10 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="font-body text-xs text-gallery-cream/30 tracking-wider" data-i18n="footer_copyright">
+                    &copy; 2024 Наследие Алексея Трофимовича Пьяницы. Все права защищены.
+                </p>
+                <div class="flex items-center space-x-8">
+                    <a href="#home" class="font-body text-xs text-gallery-cream/30 hover:text-gallery-gold/60 tracking-wider transition-colors" data-i18n="nav_home">Главная</a>
+                    <a href="#about" class="font-body text-xs text-gallery-cream/30 hover:text-gallery-gold/60 tracking-wider transition-colors" data-i18n="nav_about">О художнике</a>
+                    <a href="#exhibition" class="font-body text-xs text-gallery-cream/30 hover:text-gallery-gold/60 tracking-wider transition-colors" data-i18n="nav_exhibition">Выставка</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ===== LIGHTBOX MODAL ===== -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр работы">
+        <!-- Close button -->
+        <button class="lightbox-close" aria-label="Закрыть">&times;</button>
+
+        <!-- Counter -->
+        <div class="lightbox-counter"><span id="lb-current">1</span> / <span id="lb-total">181</span></div>
+
+        <!-- Navigation -->
+        <button class="lightbox-nav prev" aria-label="Предыдущая работа">&#8249;</button>
+        <button class="lightbox-nav next" aria-label="Следующая работа">&#8250;</button>
+
+        <!-- Image -->
+        <img id="lb-image" class="lightbox-image" src="" alt="" loading="lazy">
+
+        <!-- Info panel -->
+        <div class="lightbox-info">
+            <p id="lb-title" class="font-display text-lg md:text-xl text-gallery-cream/90"></p>
+            <p id="lb-desc" class="font-body text-sm text-gallery-cream/50 mt-1"></p>
+        </div>
+    </div>
+
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+    (function() {
+        'use strict';
+
+        /* ===========================================
+         *  TRANSLATIONS
+         * =========================================== */
+        const translations = {
+            ru: {
+                nav_logo: 'Алексей Пьяни\u0301ца',
+                nav_home: 'Главная',
+                nav_about: 'О художнике',
+                nav_exhibition: 'Выставка',
+                nav_contact: 'Контакты',
+                hero_subtitle: 'Виртуальная выставка',
+                hero_name_first: 'Алексей',
+                hero_name_last: 'Пьяни\u0301ца',
+                hero_dates: '1944 \u2014 2013 \u00a0\u2022\u00a0 Художник, военный, путешественник',
+                hero_cta: 'Войти на выставку',
+                about_label: 'Биография',
+                about_title: 'О художнике',
+                portrait_name: 'Алексей Трофимович Пьяни\u0301ца',
+                portrait_born: '15 апреля 1944, Харьковская область',
+                bio_1: 'В мастерской на верхнем этаже многоквартирного дома в подмосковной Балашихе всё выглядит так, будто её владелец только что вышел и вот-вот вернётся к своим работам. Рядом с коробкой, полной тюбиков масляной краски \u2014 банки с разноцветной эмалью, чуть поодаль стройные ряды свёрл по металлу, у стенки стоит массивная муфельная печь для обжига эмалей. По стенам висят картины, настолько разные, что представить все их принадлежащими одному человеку, непросто.',
+                bio_2: 'Всё это \u2014 богатое творческое наследие всего лишь одного человека, Алексея Трофимовича Пьяницы. Военного и артиста, путешественника и авиационного техника, мужа и отца. Художника, успевшего за не очень долгую творческую жизнь попробовать чуть ли не все доступные способы выражения той импрессии, того острого и яркого чувства окружающего мира, которое переполняло его.',
+                quote_1: 'Искусство способно украшать жизнь, но не заменять её.',
+                quote_1_author: '\u2014 Алексей Пьяни\u0301ца',
+                bio_3: 'Алексей Пьяни\u0301ца родился 15 апреля 1944 года на Украине, в селе Сеньково Купинского района Харьковской области. С самого детства ему отчаянно нравилось творчество, рисование и музыка. Когда Алексею исполнилось 14 лет, мать успела подарить ему баян \u2014 инструмент, который сопровождал его всю жизнь, как воспоминание о рано ушедшей маме.',
+                bio_4: 'В июле 1962 года Алексей становится курсантом Иркутского военного авиационно-технического училища. Случайная встреча на выставке художника Владимира Каневского на Верхней Масловке переросла в крепкую дружбу с художником-иллюстратором Эдуардом Зарянским \u2014 встречу, возможно сильнее других повлиявшую на становление Пьяницы как художника.',
+                bio_5: 'В 1976 году, убеждённый другом, Алексей Трофимович поступает в Строгановское училище на факультет дизайна. Важным этапом стало открытие аэрографии \u2014 струя краски из аэрографа словно становилась инверсионным следом самолёта. Серия работ, посвящённых фигурам высшего пилотажа, стала отправной точкой, в которой Пьяни\u0301ца сформировал свой собственный, непохожий ни на кого, художественный почерк.',
+                bio_6: 'В 1994 году, в возрасте 50 лет, после почти тридцати лет службы, Алексей Трофимович уходит на пенсию в звании полковника ВВС. Именно тогда начинается самый плодотворный этап: более 300 картин были созданы за 19 лет, в которые он смог полностью отдать себя искусству. Куба, Чили, Доминикана, Шотландия, Таймыр \u2014 из каждого путешествия он привозил новые впечатления, тут же выплёскивая их красками.',
+                quote_2: 'Я на 100 процентов уверен: отец жил не ради картин. Он жил ради мгновений их создания.',
+                quote_2_author: '\u2014 Виктор Зарудный, младший сын',
+                bio_7: 'Он не тяготился тем, что есть какие-то признанные, маститые художники, и есть он. Он трезво оценивал, как прошла его жизнь. Трагедии не было. И он был счастливым человеком. Счастливым.',
+                exhibition_label: 'Коллекция работ',
+                exhibition_title: 'Выставка',
+                exhibition_desc: 'Более 180 произведений \u2014 живопись, аэрография, пространственные композиции, этюды',
+                load_more: 'Показать ещё',
+                contact_label: 'Связаться',
+                contact_title: 'Контакты',
+                contact_email_label: 'Email',
+                contact_location_label: 'Местоположение',
+                contact_location: 'Балашиха, Площадь Победы, д.1',
+                contact_legacy_label: 'Наследие',
+                contact_legacy: 'Семья Зарудных',
+                footer_copyright: '\u00a9 2024 Наследие Алексея Трофимовича Пьяницы. Все права защищены.',
+                views_label: 'Просмотры:',
+                lang_btn: 'EN',
+                lang_btn_mobile: 'EN'
+            },
+            en: {
+                nav_logo: 'Alexey Pyan\u00edtsa',
+                nav_home: 'Home',
+                nav_about: 'About',
+                nav_exhibition: 'Exhibition',
+                nav_contact: 'Contact',
+                hero_subtitle: 'Virtual Exhibition',
+                hero_name_first: 'Alexey',
+                hero_name_last: 'Pyan\u00edtsa',
+                hero_dates: '1944 \u2014 2013 \u00a0\u2022\u00a0 Artist, military officer, traveler',
+                hero_cta: 'Enter the Exhibition',
+                about_label: 'Biography',
+                about_title: 'About the Artist',
+                portrait_name: 'Alexey Trofimovich Pyan\u00edtsa',
+                portrait_born: 'April 15, 1944, Kharkiv region',
+                bio_1: 'In a studio on the top floor of an apartment building in Balashikha, near Moscow, everything looks as if its owner has just stepped out and is about to return to his work. Next to a box full of oil paint tubes stand jars of colorful enamel, a little further away neat rows of metal drill bits, and against the wall a massive muffle furnace for firing enamels. Paintings hang on the walls, so different from one another that it is hard to imagine them all belonging to the same person.',
+                bio_2: 'All of this is the rich creative legacy of just one man \u2014 Alexey Trofimovich Pyanitsa. A soldier and performer, a traveler and aviation technician, a husband and father. An artist who, in a relatively short creative life, managed to try nearly every available means of expressing the vivid, intense feeling of the world around him that filled his soul.',
+                quote_1: 'Art can adorn life, but not replace it.',
+                quote_1_author: '\u2014 Alexey Pyan\u00edtsa',
+                bio_3: 'Alexey Pyan\u00edtsa was born on April 15, 1944, in Ukraine, in the village of Senkovo, Kupinsky district, Kharkiv region. From earliest childhood he was passionately drawn to creativity, drawing and music. When Alexey turned 14, his mother managed to give him a bayan (button accordion) \u2014 an instrument that accompanied him throughout his life, a memento of a mother who passed away too soon.',
+                bio_4: 'In July 1962, Alexey enrolled as a cadet at the Irkutsk Military Aviation Technical School. A chance encounter at an exhibition by the artist Vladimir Kanevsky on Verkhnyaya Maslovka grew into a lasting friendship with illustrator Eduard Zaryansky \u2014 a meeting that perhaps influenced Pyanitsa\'s development as an artist more than any other.',
+                bio_5: 'In 1976, persuaded by his friend, Alexey Trofimovich enrolled at the Stroganov School of Design. A pivotal moment was the discovery of airbrush art \u2014 the stream of paint from the airbrush seemed to become the contrail of an aircraft. A series of works dedicated to aerobatic maneuvers became the starting point at which Pyan\u00edtsa forged his own unique, unmistakable artistic style.',
+                bio_6: 'In 1994, at the age of 50, after nearly thirty years of military service, Alexey Trofimovich retired with the rank of Air Force Colonel. That was when the most prolific period began: over 300 paintings were created in the 19 years during which he could devote himself entirely to art. Cuba, Chile, the Dominican Republic, Scotland, Taimyr \u2014 from every journey he brought back new impressions, immediately pouring them onto canvas.',
+                quote_2: 'I am 100 percent certain: my father did not live for the paintings. He lived for the moments of creating them.',
+                quote_2_author: '\u2014 Viktor Zarudny, youngest son',
+                bio_7: 'He was never burdened by the fact that there were recognized, established artists and then there was him. He soberly assessed how his life had gone. There was no tragedy. And he was a happy man. Happy.',
+                exhibition_label: 'Collection',
+                exhibition_title: 'Exhibition',
+                exhibition_desc: 'Over 180 works \u2014 painting, airbrush art, spatial compositions, studies',
+                load_more: 'Show More',
+                contact_label: 'Get in Touch',
+                contact_title: 'Contact',
+                contact_email_label: 'Email',
+                contact_location_label: 'Location',
+                contact_location: 'Balashikha, Ploshchad Pobedy, 1',
+                contact_legacy_label: 'Legacy',
+                contact_legacy: 'The Zarudny Family',
+                footer_copyright: '\u00a9 2024 Legacy of Alexey Trofimovich Pyanitsa. All rights reserved.',
+                views_label: 'Views:',
+                lang_btn: 'RU',
+                lang_btn_mobile: 'RU'
+            }
+        };
+
+        let currentLang = localStorage.getItem('lang') || 'ru';
+
+        function applyLang(lang) {
+            currentLang = lang;
+            localStorage.setItem('lang', lang);
+            document.documentElement.lang = lang;
+            const t = translations[lang];
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.dataset.i18n;
+                if (t[key] !== undefined) {
+                    el.textContent = t[key];
+                }
+            });
+            // Update lang button text
+            const langBtn = document.getElementById('lang-btn');
+            if (langBtn) langBtn.textContent = t.lang_btn;
+            // Update page title
+            if (lang === 'en') {
+                document.title = 'Alexey Trofimovich Pyan\u00edtsa \u2014 Virtual Exhibition';
+            } else {
+                document.title = 'Алексей Трофимович Пьяни\u0301ца \u2014 Виртуальная выставка';
+            }
+        }
+
+        // Expose toggle function globally
+        window.toggleLang = function() {
+            applyLang(currentLang === 'ru' ? 'en' : 'ru');
+        };
+
+        // Apply saved language on load
+        if (currentLang !== 'ru') {
+            applyLang(currentLang);
+        }
+
+        /* ===========================================
+         *  ARTWORK DATA
+         * =========================================== */
+        const artworks = [];
+
+        for (let i = 1; i <= 181; i++) {
+            if (i === 35) continue;
+            if (i >= 134 && i <= 142) continue;
+            if (i === 180) continue;
+            const num = String(i).padStart(3, '0');
+            artworks.push({
+                id: i,
+                src: `./images/${num}.jpg`,
+                title: '',
+                desc: ''
+            });
+        }
+
+        /* ===========================================
+         *  GALLERY RENDERING (lazy load in batches)
+         * =========================================== */
+        const BATCH_SIZE = 24;
+        let loadedCount = 0;
+        const galleryGrid = document.getElementById('gallery-grid');
+        const loadMoreBtn = document.getElementById('load-more-btn');
+        const loadMoreContainer = document.getElementById('load-more-container');
+
+        function renderBatch() {
+            const fragment = document.createDocumentFragment();
+            const end = Math.min(loadedCount + BATCH_SIZE, artworks.length);
+
+            for (let i = loadedCount; i < end; i++) {
+                const art = artworks[i];
+                const card = document.createElement('div');
+                card.className = 'gallery-card fade-in';
+                card.dataset.index = i;
+                card.innerHTML = `
+                    <img src="${art.src}" alt="${art.title}" loading="lazy">
+                    <div class="card-overlay">
+                    </div>
+                `;
+                card.addEventListener('click', () => openLightbox(i));
+                fragment.appendChild(card);
+            }
+
+            galleryGrid.appendChild(fragment);
+            loadedCount = end;
+
+            requestAnimationFrame(() => {
+                document.querySelectorAll('.gallery-card.fade-in:not(.visible)').forEach((el, idx) => {
+                    setTimeout(() => el.classList.add('visible'), idx * 40);
+                });
+            });
+
+            if (loadedCount >= artworks.length) {
+                loadMoreContainer.style.display = 'none';
+            }
+        }
+
+        loadMoreBtn.addEventListener('click', renderBatch);
+        renderBatch();
+
+        /* ===========================================
+         *  LIGHTBOX
+         * =========================================== */
+        const lightbox = document.getElementById('lightbox');
+        const lbImage = document.getElementById('lb-image');
+        const lbTitle = document.getElementById('lb-title');
+        const lbDesc = document.getElementById('lb-desc');
+        const lbCurrent = document.getElementById('lb-current');
+        const lbTotal = document.getElementById('lb-total');
+        let currentIndex = 0;
+
+        lbTotal.textContent = artworks.length;
+
+        function openLightbox(index) {
+            currentIndex = index;
+            updateLightbox();
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function updateLightbox() {
+            const art = artworks[currentIndex];
+            lbImage.src = art.src;
+            lbImage.alt = art.title;
+            lbTitle.textContent = '';
+            lbDesc.textContent = art.desc;
+            lbCurrent.textContent = currentIndex + 1;
+        }
+
+        function prevArtwork() {
+            currentIndex = (currentIndex - 1 + artworks.length) % artworks.length;
+            updateLightbox();
+        }
+
+        function nextArtwork() {
+            currentIndex = (currentIndex + 1) % artworks.length;
+            updateLightbox();
+        }
+
+        lightbox.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
+        lightbox.querySelector('.lightbox-nav.prev').addEventListener('click', prevArtwork);
+        lightbox.querySelector('.lightbox-nav.next').addEventListener('click', nextArtwork);
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('active')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') prevArtwork();
+            if (e.key === 'ArrowRight') nextArtwork();
+        });
+
+        let touchStartX = 0;
+        let touchEndX = 0;
+        lightbox.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        lightbox.addEventListener('touchend', (e) => {
+            touchEndX = e.changedTouches[0].screenX;
+            const diff = touchStartX - touchEndX;
+            if (Math.abs(diff) > 50) {
+                if (diff > 0) nextArtwork();
+                else prevArtwork();
+            }
+        }, { passive: true });
+
+        /* ===========================================
+         *  NAVBAR — solid on scroll
+         * =========================================== */
+        const navbar = document.getElementById('navbar');
+        function handleScroll() {
+            if (window.scrollY > 80) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        }
+        window.addEventListener('scroll', handleScroll, { passive: true });
+
+        /* ===========================================
+         *  MOBILE MENU
+         * =========================================== */
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        hamburgerBtn.addEventListener('click', () => {
+            hamburgerBtn.classList.toggle('active');
+            mobileMenu.classList.toggle('open');
+            document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburgerBtn.classList.remove('active');
+                mobileMenu.classList.remove('open');
+                document.body.style.overflow = '';
+            });
+        });
+
+        /* ===========================================
+         *  FADE-IN ON SCROLL (Intersection Observer)
+         * =========================================== */
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px 0px -60px 0px',
+            threshold: 0.1
+        };
+
+        const fadeObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    fadeObserver.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        function observeFadeElements() {
+            document.querySelectorAll('.fade-in:not(.visible)').forEach(el => {
+                fadeObserver.observe(el);
+            });
+        }
+        observeFadeElements();
+
+        const galleryObserverMutation = new MutationObserver(() => {
+            observeFadeElements();
+        });
+        galleryObserverMutation.observe(galleryGrid, { childList: true });
+
+        /* ===========================================
+         *  GOLD LINE ANIMATION on hero
+         * =========================================== */
+        setTimeout(() => {
+            document.querySelector('.gold-line')?.classList.add('visible');
+        }, 800);
+
+        /* ===========================================
+         *  SMOOTH SCROLL for anchor links
+         * =========================================== */
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offset = 80;
+                    const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+                    window.scrollTo({ top, behavior: 'smooth' });
+                }
+            });
+        });
+
+    })();
+    </script>
+
+    <!-- View Counter Script -->
+    <script>
+    (function() {
+        const COUNTER_KEY = 'pyanitsa_exhibition_views';
+        const counterEl = document.getElementById('view-counter');
+
+        // Use localStorage to count unique visits per browser session
+        // For a real hosted site, replace with a server-side counter or API
+        let views = parseInt(localStorage.getItem(COUNTER_KEY) || '0');
+
+        // Check if this is a new session (not already counted in this session)
+        if (!sessionStorage.getItem('counted')) {
+            views++;
+            localStorage.setItem(COUNTER_KEY, views);
+            sessionStorage.setItem('counted', '1');
+        }
+
+        // Animate counter
+        if (counterEl) {
+            let current = 0;
+            const duration = 1500;
+            const step = Math.max(1, Math.floor(views / 60));
+            const interval = setInterval(() => {
+                current += step;
+                if (current >= views) {
+                    current = views;
+                    clearInterval(interval);
+                }
+                counterEl.textContent = current.toLocaleString();
+            }, duration / (views / step));
+        }
+    })();
+    </script>
+
+</body>
+</html>
